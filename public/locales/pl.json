@@ -11,27 +11,27 @@
   "hero": {
     "badge": "Szukam roli Juniora / Stażu",
     "title": "Cześć, jestem <span class=\"highlight\"><br>Kacper Gumulak</span>",
-    "subtitle": "Student informatyki i <strong>Inżynier Oprogramowania</strong>. Łączę solidny backend w C#/.NET z dynamicznymi interfejsami w React oraz nowoczesną architekturą Cloud-Native, tworząc skalowalne aplikacje end-to-end.",
-    "btnProjects": "Zobacz Moje Projekty <i class=\"fa-solid fa-arrow-right ml-8\"></i>",
-    "btnTalk": "Porozmawiajmy"
+    "subtitle": "Student informatyki i <strong>Junior Software & Cloud Engineer</strong>. Piszę aplikacje webowe w C#/.NET i React, a przy okazji świetnie bawię się drugą połową tej układanki - konteneryzacją, automatyzacją wdrożeń oraz utrzymywaniem ich na Linuxie i w Azure.",
+    "btnProjects": "Zobacz Projekty <i class=\"fa-solid fa-arrow-right ml-8\"></i>",
+    "btnTalk": "Pogadajmy"
   },
   "about": {
     "badge": "Moja Historia",
     "title": "Więcej niż <span class=\"highlight\">Kod.</span>",
-    "p1": "Jestem studentem Informatyki na Politechnice Krakowskiej z niezwykle pragmatycznym podejściem do rozwiązywania problemów. Traktuję inżynierię oprogramowania nie tylko jako pisanie składni, ale jako projektowanie niezawodnych systemów, które dostarczają realną wartość. Biorę pełną odpowiedzialność za moją pracę, napędzany wyzwaniami transformacji złożonych wymagań biznesowych w logiczne, dobrze ułożone architektury.",
-    "p2": "Moja droga zawodowa nie zaczęła się w IDE. Lata doświadczenia w profesjonalnej obsłudze klienta wykuły mój najsilniejszy atut: komunikację. Nauczyłem się, jak aktywnie słuchać, deeskalować stresujące sytuacje i tłumaczyć skomplikowany, techniczny żargon na <span class=\"highlight\">jasny, przyjazny język</span>. Buduję dla ludzi, nie tylko dla maszyn.",
-    "p3": "Moja chęć do nauki i optymalizacji wykracza poza tradycyjne programowanie. Aktywnie wykorzystuję narzędzia AI i inżynierię promptów, aby usprawnić moją codzienną pracę i przyspieszyć tworzenie kodu. Kiedy odchodzę od klawiatury, by zachować zdrowy balans, znajdziesz mnie na ścieżkach biegowych, siłowni, śledzącego nowinki technologiczne lub ćwiczącego mój hiszpański."
+    "p1": "Studiuję informatykę na Politechnice Krakowskiej, a moja droga do IT wcale nie była linią prostą. Zaczynałem od C#, bo marzyło mi się robienie gier. Szybkie zderzenie z rynkiem dla juniorów przekierowało mnie w backend .NET, później dorzuciłem Reacta i TypeScript, żeby samemu dowozić całe aplikacje, a po drodze wkręciłem się na dobre w Linuxa, Dockera i chmurę Azure.",
+    "p2": "Zanim zacząłem pisać kod komercyjnie, pracowałem w obsłudze klienta. Kiedy na ORLEN-ie awansowałem na kierownika zmiany, szczerze nie byłem pewien, czy ogarnę to zadanie - ale z dnia na dzień szło coraz lepiej. Razem ze wsparciem technicznym w Polkomtelu nauczyło mnie to trzymać zimną krew przy awariach i tłumaczyć techniczne tematy <span class=\"highlight\">normalnym, ludzkim językiem</span> zamiast brzmieć jak instrukcja obsługi.",
+    "p3": "Lubię praktyczne rozwiązania, więc na co dzień korzystam z narzędzi AI do przyspieszania debugowania, pisania skryptów i nudnego boilerplate'u (pilnując przy tym, żebym rozumiał każdą linijkę, którą wrzucam do repo). Po godzinach resetuję głowę na bieganiu i siłowni, śledzę nowinki ze świata tech i powoli rozwijam swój hiszpański."
   },
   "skills": {
     "badge": "Mój Tech Stack",
-    "title": "Narzędzia <span class=\"highlight\">Pracy.</span>",
-    "p1": "Od projektowania baz danych po zautomatyzowane wdrażanie chmury, używam nowoczesnego i wszechstronnego zestawu narzędzi. Skupiam się na rygorystycznych zasadach backendu, takich jak <strong>Clean Architecture</strong> i <strong>MediatR</strong>, w połączeniu z infrastrukturą jako kodem (Terraform) i rozwiązaniami bezserwerowymi (Azure), zapewniając wysoką niezawodność i skalowalność.",
-    "p2": "We frontendzie stosuję inżynieryjne podejście z dbałością o detale. Wykorzystując <strong>React i TypeScript</strong>, buduję modułowe i wydajne interfejsy oparte na zasadzie DRY – eliminując redundantny kod CSS, wyciągając logikę do wielokrotnego użytku i płynnie integrując lokalizację <strong>i18n</strong>.",
-    "p3": "Dodatkowo aktywnie łączę inżynierię z inteligentnymi narzędziami. Wdrażając zaawansowane <strong>wzorce AI i Prompt Engineering</strong>, przyspieszam proces mojej nauki, optymalizuję potoki CI/CD oraz automatyzuję codzienne rutyny testowe."
+    "title": "Narzędzia, których <span class=\"highlight\">Faktycznie Używam.</span>",
+    "p1": "Obecnie najmocniej siedzę w tematach infrastrukturalnych. Dużo pracuję z <strong>Microsoft Azure, Terraformem, Dockerem i Linuxem</strong> - konfiguruję prywatne sieci, reverse proxy w Nginxie, automatyczne pipeline'y w GitHub Actions i szyfrowane backupy, żeby aplikacje nie działały tylko na moim localhoście.",
+    "p2": "To wszystko stoi na solidnej bazie full-stackowej. Po stronie backendu trzymam się <strong>C# / .NET 11</strong>, Clean Architecture i PostgreSQL, a na froncie buduję czyste interfejsy w <strong>React i TypeScript</strong> (albo w czystym JS, kiedy chcę, żeby strona była lekka - dokładnie tak jak tutaj).",
+    "p3": "Lubię też łączyć klasyczną inżynierię z <strong>narzędziami AI i Prompt Engineeringiem</strong> - od przyspieszania testów i diagnozowania błędów po własne małe agenty w .NET, które robią za mnie wstępne code review PR-ów albo filtrują oferty pracy."
   },
   "projects": {
     "badge": "Portfolio",
-    "title": "Wybrane <span class=\"highlight\">Projekty.</span>",
+    "title": "Rzeczy, które <span class=\"highlight\">Zbudowałem.</span>",
     "viewCode": "ZOBACZ KOD <i class=\"fa-brands fa-github ml-8\"></i>"
   },
   "certs": {
@@ -40,16 +40,16 @@
     "verify": "Zweryfikuj <i class=\"fa-solid fa-arrow-right ml-8\"></i>"
   },
   "contact": {
-    "badge": "Gotowy do startu?",
-    "title": "Zbudujmy razem coś<br><span class=\"highlight\">wyjątkowego</span>.",
+    "badge": "Chcesz pogadać?",
+    "title": "Masz projekt lub ofertę?<br><span class=\"highlight\">Odezwij się.</span>",
     "call": "Zadzwoń",
-    "facebook": "Profil Facebook",
-    "linkedin": "Profil LinkedIn",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
     "github": "Sprawdź mój kod",
-    "email": "Napisz do mnie"
+    "email": "Napisz maila"
   },
   "notFound": {
-    "message": "Ups! Wygląda na to, że się zgubiłeś.<br>Strona, której szukasz, nie istnieje.",
-    "button": "Wróć do Startu"
+    "message": "Ups! Wygląda na to, że ta strona zabłądziła.<br>Nawet mój Nginx nie ma pojęcia, gdzie jest.",
+    "button": "Wróć na Start"
   }
 }

@@ -3,52 +3,52 @@
     "id": 1,
     "title": "Kraków360",
     "description": {
-      "en": "Smart City decision-support platform and 15-Minute City simulator integrating 52 municipal open datasets across 18 districts. Features a .NET 9 Minimal API with Clean Architecture, React 19 cartography (Leaflet), a Python GIS/econometric ETL pipeline, and a RAG-grounded AI assistant (DeepSeek V3).",
-      "pl": "Platforma wspomagania decyzji Smart City i symulator Miasta 15-minutowego integrujący 52 miejskie zbiory otwartych danych dla 18 dzielnic. Wykorzystuje .NET 9 Minimal API (Clean Architecture), kartografię w React 19 (Leaflet), potok ETL/GIS w Pythonie oraz asystenta AI opartego o RAG (DeepSeek V3)."
+      "en": "Awarded 2nd place in Kraków's official Open Data competition. A Smart City app combining 52 municipal datasets across 18 districts - I built the .NET 9 backend, React 19 + Leaflet map UI, DeepSeek AI city assistant, and Docker/VPS deployment.",
+      "pl": "Zdobywca 2. miejsca w oficjalnym konkursie Open Data Miasta Krakowa. Aplikacja Smart City łącząca 52 miejskie zbiory danych dla 18 dzielnic - odpowiadałem za backend w .NET 9, mapy w React 19 + Leaflet, asystenta AI (DeepSeek) oraz wdrożenie na VPS."
     },
     "imageUrl": "/assets/images/cracow360.png",
-    "tags": ["C# 13 / .NET 9", "React 19 & TS", "Python GIS / ETL", "Clean Architecture", "Leaflet & GeoJSON", "DeepSeek AI (RAG)", "SQLite & EF Core 9", "Docker & CI/CD"],
+    "tags": [".NET 9", "React 19 & TS", "Clean Architecture", "Leaflet Maps", "DeepSeek AI", "SQLite & EF Core", "Docker"],
     "githubUrl": "https://github.com/zephir-x/cracow360"
   },
   {
     "id": 2,
     "title": "VPS Edge Infra",
     "description": {
-      "en": "Production multi-project PaaS infrastructure orchestrating 13 containers (4 web platforms, 3 PostgreSQL engines, SQLite, and a custom L4 TCP game relay) within a strict 9.8 GB storage ceiling. Powered by Cloudflare IPv6 Edge, Nginx L7 Reverse Proxy, UFW hardening, and Zero-Build GHCR workflows.",
-      "pl": "Produkcyjna infrastruktura PaaS orkiestrująca 13 kontenerów (4 platformy webowe, 3 bazy PostgreSQL, SQLite oraz autorski przekaźnik L4 TCP) w rygorystycznym limicie 9.8 GB dysku. Oparta o Cloudflare IPv6 Edge, Nginx L7 Reverse Proxy, hardening UFW oraz potoki Zero-Build GHCR."
+      "en": "My self-hosted production Linux VPS running 14 Docker containers (4 web apps, 3 PostgreSQL databases, SQLite, a TCP game relay, and Watchtower) inside a tight 9.8 GB disk limit. Features Nginx behind Cloudflare IPv6, Pull CD, and daily encrypted backups to Cloudflare R2.",
+      "pl": "Mój własny produkcyjny serwer Linux VPS utrzymujący 14 kontenerów Dockera (4 aplikacje webowe, 3 bazy PostgreSQL, SQLite, serwer TCP do gry i Watchtower) w ciasnym limicie 9.8 GB dysku. Ma Nginx za Cloudflare IPv6, automatyczny Pull CD i codzienne szyfrowane backupy na Cloudflare R2."
     },
     "imageUrl": "/assets/images/vps-infra.png",
-    "tags": ["Docker Compose", "Nginx Reverse Proxy", "Linux VPS & UFW", "Cloudflare IPv6", "GitHub Actions (GHCR)", ".NET & Postgres Tuning", "Security Hardening"],
+    "tags": ["Linux & Bash", "Docker Compose", "Nginx", "Cloudflare DNS & R2", "Watchtower", "GitHub Actions", "UFW"],
     "githubUrl": "https://github.com/zephir-x/vps-edge-infrastructure"
   },
   {
     "id": 3,
     "title": "ProjectHub",
     "description": {
-      "en": "Enterprise-grade Agile management platform featuring a real-time reactive Kanban board. Built with strict Clean Architecture, two-tier Role-Based Access Control (RBAC), an in-process MediatR event bus, and EF Core Soft Delete. Fully containerized and deployed via automated CI/CD to a Multi-Tenant Linux VPS.",
-      "pl": "Platforma do zarządzania projektami Agile klasy Enterprise z reaktywną tablicą Kanban w czasie rzeczywistym. System oparty o restrykcyjną Clean Architecture, dwupoziomowy RBAC, szynę zdarzeń MediatR oraz EF Core Soft Delete. W pełni skonteneryzowany i wdrożony przez zautomatyzowane CI/CD na Multi-Tenant Linux VPS."
+      "en": "A Jira-inspired team task manager with a live Kanban board powered by SignalR. Built with .NET 9, React 19, Clean Architecture, MediatR, role-based access control, and automated deployment straight to my Linux VPS.",
+      "pl": "Aplikacja do zarządzania zadaniami w stylu Jiry z tablicą Kanban odświeżaną na żywo przez SignalR. Zbudowana w .NET 9 i React 19 z Clean Architecture, MediatR, kontrolą uprawnień (RBAC) oraz automatycznym wdrożeniem na mój serwer VPS."
     },
     "imageUrl": "/assets/images/projecthub.jpg",
-    "tags": ["C# 13 / .NET 9", "React 19 & TS", "SignalR (WebSockets)", "Clean Architecture", "MediatR", "PostgreSQL", "Docker & CI/CD", "RBAC Auth", "xUnit"],
+    "tags": ["C# / .NET 9", "React 19 & TS", "SignalR", "Clean Architecture", "MediatR", "PostgreSQL", "Docker & CI/CD", "xUnit"],
     "githubUrl": "https://github.com/zephir-x/pk-ztpai/tree/main/project"
   },
   {
     "id": 4,
     "title": "2D Billiards",
     "description": {
-      "en": "A custom-built, deterministic 2D physics billiards engine with real-time 1v1 online multiplayer. Features strict Domain-Driven Design (DDD), a proprietary 480Hz collision resolver, an authoritative host network model with a dedicated Docker relay server, and 100% automated test coverage.",
-      "pl": "Autorski, deterministyczny silnik fizyki bilarda 2D z trybem multiplayer 1v1 w czasie rzeczywistym. Wykorzystuje restrykcyjne DDD, własny resolver kolizji 480Hz, autorytatywny model sieciowy oparty na serwerze przekaźnikowym w Dockerze i posiada 100% pokrycie testami."
+      "en": "A throwback to why I started learning C# in the first place - a 2D billiards physics engine written from scratch without Unity or Box2D. Includes 1v1 online multiplayer over my own Dockerized TCP relay server and 76 automated unit tests.",
+      "pl": "Powrót do powodu, dla którego w ogóle zacząłem uczyć się C# - silnik fizyki bilarda 2D napisany od zera bez Unity czy Box2D. Ma tryb multiplayer 1v1 przez mój własny serwer przekaźnikowy TCP w Dockerze oraz 76 testów jednostkowych."
     },
     "imageUrl": "/assets/images/billiards.png",
-    "tags": ["C# 13", ".NET 9", "Multiplayer (TCP Relay)", "Docker", "Raylib-cs", "Domain-Driven-Design", "Physics Simulation", "Agentic-Driven", "xUnit", "Clean Architecture"],
+    "tags": ["C# / .NET 9", "TCP Multiplayer", "Docker", "Raylib-cs", "DDD", "Physics", "xUnit"],
     "githubUrl": "https://github.com/zephir-x/billards-game"
   },
   {
     "id": 5,
     "title": "Code Reviewer",
     "description": {
-      "en": "Autonomous CI/CD code review agent that uses Google Gemini and Octokit to detect architecture, security, and performance issues in pull requests and publish native inline comments.",
-      "pl": "Autonomiczny agent CI/CD do code review wykorzystujący Google Gemini i Octokit. Wykrywa problemy z architekturą, bezpieczeństwem i wydajnością w Pull Requestach, publikując natywne komentarze w kodzie."
+      "en": "A small .NET 9 tool that runs inside GitHub Actions, reads pull request diffs via Octokit, and uses Google Gemini to drop inline comments when I accidentally sneak in bad architecture or security bugs.",
+      "pl": "Mały agent w .NET 9 odpalany w GitHub Actions, który pobiera diffy z Pull Requestów przez Octokit i za pomocą Google Gemini wrzuca komentarze w kodzie, kiedy przypadkiem przemycę błąd w architekturze albo bezpieczeństwie."
     },
     "imageUrl": "/assets/images/code-reviewer.jpg",
     "tags": [".NET 9", "C#", "Google Gemini", "GitHub Actions", "Octokit", "Polly"],
@@ -58,30 +58,30 @@
     "id": 6,
     "title": "Job Matcher",
     "description": {
-      "en": "Autonomous cloud-native recruitment agent that uses Google Gemini to evaluate job offers against a candidate profile and delivers curated matches to Discord.",
-      "pl": "Autonomiczny agent rekrutacyjny w chmurze, używający Google Gemini do oceny ofert pracy pod kątem profilu kandydata i dostarczający wyselekcjonowane dopasowania bezpośrednio na Discord."
+      "en": "Searching for a junior IT job gets repetitive fast, so I automated part of it. This scheduled .NET 9 worker scans job listings, scores them against my profile using Google Gemini, and pings the best matches straight to Discord.",
+      "pl": "Przeglądanie setek ofert dla juniorów szybko się nudzi, więc część tego procesu zautomatyzowałem. Ten worker w .NET 9 skanuje ogłoszenia, ocenia je pod mój profil przez Google Gemini i wrzuca najlepsze trafienia prosto na Discorda."
     },
     "imageUrl": "/assets/images/job-matcher.jpg",
-    "tags": [".NET 9", "C#", "Google Gemini", "GitHub Actions", "Discord", "REST APIs"],
+    "tags": [".NET 9", "C#", "Google Gemini", "GitHub Actions", "Discord", "Polly"],
     "githubUrl": "https://github.com/zephir-x/job-matcher"
   },
   {
     "id": 7,
     "title": "Azure Infra Hub",
     "description": {
-      "en": "A centralized cloud management architecture provisioned via Terraform on Microsoft Azure. Features isolated VNETs, Zero Trust security with Managed Identities, and automated CI/CD deployments.",
-      "pl": "Scentralizowana architektura zarządzania chmurą wdrożona przez Terraform na Microsoft Azure. Posiada izolowane sieci VNET, bezpieczeństwo Zero Trust z Managed Identities oraz zautomatyzowane wdrożenia CI/CD."
+      "en": "Modular Terraform setup for deploying containerized .NET and PHP apps to Azure Container Apps (including an Nginx + PHP sidecar). Includes a private VNET, isolated PostgreSQL, Key Vault, Managed Identities, and self-hosted CI/CD runners behind Bastion.",
+      "pl": "Modułowa konfiguracja w Terraformie do wdrażania skonteneryzowanych aplikacji .NET i PHP na Azure Container Apps (w tym w układzie Sidecar Nginx + PHP). Zawiera prywatną sieć VNET, izolowanego PostgreSQL-a, Key Vault, Managed Identities i własne runnery CI/CD za Bastionem."
     },
     "imageUrl": "/assets/images/azure-hub.jpg",
-    "tags": ["Azure", "Terraform", "GitHub Actions", "CI/CD", "Linux", "Docker", "PostgreSQL", "Nginx"],
+    "tags": ["Microsoft Azure", "Terraform", "GitHub Actions", "CI/CD", "Linux", "Docker", "PostgreSQL", "Nginx"],
     "githubUrl": "https://github.com/zephir-x/azure-infrastructure-hub"
   },
   {
     "id": 8,
     "title": "GymCore",
     "description": {
-      "en": "A comprehensive, highly-concurrent SaaS platform built for boutique fitness clubs. Features Clean Architecture, CQRS, Stripe API integrations, and optimistic concurrency control.",
-      "pl": "Kompleksowa, wysoce współbieżna platforma SaaS stworzona dla klubów fitness. Posiada Czystą Architekturę, CQRS, integrację ze Stripe API oraz optymistyczną kontrolę współbieżności."
+      "en": "Full-stack booking and membership app for fitness clubs built with .NET 9, React, and PostgreSQL. Uses CQRS, EF Core optimistic concurrency to stop double bookings, and Stripe webhooks for subscriptions.",
+      "pl": "Aplikacja full-stack do rezerwacji zajęć i karnetów dla klubów fitness w .NET 9, React i PostgreSQL. Wykorzystuje CQRS, optymistyczną kontrolę współbieżności w EF Core przeciw podwójnym rezerwacjom oraz webhooki Stripe do płatności."
     },
     "imageUrl": "/assets/images/gymcore.jpg",
     "tags": [".NET 9", "React", "TypeScript", "CQRS", "PostgreSQL", "Docker", "Stripe API"],
@@ -91,30 +91,30 @@
     "id": 9,
     "title": "Portfolio Site",
     "description": {
-      "en": "A decoupled, framework-less interactive portfolio powered by Vanilla JS, JSON, and fully containerized with Docker.",
-      "pl": "Zdecoupled, interaktywne portfolio bez frameworków, napędzane Vanilla JS, JSON i w pełni skonteneryzowane przy użyciu Dockera."
+      "en": "The very website you're looking at right now - built with plain Vanilla JS, HTML, CSS, and JSON files instead of pulling in a 300 MB frontend framework. Comes with a custom PL/EN switcher, Docker setup, and Cloudflare Pages CI/CD.",
+      "pl": "Dokładnie ta strona, którą właśnie oglądasz - napisana w czystym Vanilla JS, HTML, CSS i JSON-ach zamiast stawiania 300 MB frameworka do prostej wizytówki. Ma własny przełącznik PL/EN, konfigurację w Dockerze i automatyczny deploy na Cloudflare Pages."
     },
     "imageUrl": "/assets/images/portfolio-site.png",
-    "tags": ["Docker", "JavaScript", "HTML5", "CSS3", "JSON"],
+    "tags": ["Vanilla JS", "HTML5", "CSS3", "JSON", "Docker", "Cloudflare Pages"],
     "githubUrl": "https://github.com/zephir-x/portfolio-site"
   },
   {
     "id": 10,
     "title": "GameNest",
     "description": {
-      "en": "Digital Game Distribution Platform built from scratch using a custom MVC architecture and Object-Oriented Programming.",
-      "pl": "Platforma do cyfrowej dystrybucji gier zbudowana od zera, wykorzystująca autorską architekturę MVC oraz Programowanie Obiektowe."
+      "en": "A digital game store web app built from scratch without frameworks to really understand how MVC routing, OOP, PostgreSQL queries, and Docker work under the hood.",
+      "pl": "Sklep z grami cyfrowymi napisany od zera bez frameworków, żeby na własnej skórze zrozumieć, jak pod spodem działają routing MVC, programowanie obiektowe, zapytania w PostgreSQL i Docker."
     },
     "imageUrl": "/assets/images/game-store.jpg",
-    "tags": ["Pure PHP", "PostgreSQL", "Docker", "JavaScript", "HTML5", "CSS3", "MVC"],
+    "tags": ["PHP", "PostgreSQL", "Docker", "JavaScript", "HTML5", "CSS3", "MVC"],
     "githubUrl": "https://github.com/zephir-x/game-store"
   },
   {
     "id": 11,
     "title": "Finance Tracker",
     "description": {
-      "en": "Desktop personal finance management app utilizing data-binding concepts and local storage.",
-      "pl": "Desktopowa aplikacja do zarządzania finansami osobistymi, wykorzystująca koncepcje data-bindingu oraz pamięci lokalnej."
+      "en": "An early university desktop app for tracking personal expenses, built in C#, .NET 8, and WPF with MVVM data-binding and local SQLite storage.",
+      "pl": "Wcześniejsza uczelniana aplikacja desktopowa do pilnowania domowego budżetu, napisana w C#, .NET 8 i WPF z wykorzystaniem wzorca MVVM oraz lokalnej bazy SQLite."
     },
     "imageUrl": "/assets/images/finance-tracker.jpg",
     "tags": ["C#", ".NET 8", "WPF", "SQLite", "MVVM"],
@@ -124,11 +124,11 @@
     "id": 12,
     "title": "Hotel API",
     "description": {
-      "en": "RESTful API for a hotel reservation management system.",
-      "pl": "RESTful API dla systemu zarządzania rezerwacjami hotelowymi."
+      "en": "One of my first .NET backend projects - a clean REST API for managing hotel reservations using ASP.NET Core, EF Core, SQLite, and Swagger.",
+      "pl": "Jeden z moich pierwszych projektów backendowych w .NET - czyste REST API do obsługi rezerwacji hotelowych zbudowane w ASP.NET Core, EF Core, SQLite i Swaggerze."
     },
     "imageUrl": "/assets/images/hotel-api.jpg",
-    "tags": [".NET 9", "ASP.NET", "SQLite", "EF Core", "Swagger"],
+    "tags": [".NET 9", "ASP.NET Core", "SQLite", "EF Core", "Swagger"],
     "githubUrl": "https://github.com/geniuszmath75/dotnet-programming-pk/tree/main/project/HotelRestApi"
   }
 ]

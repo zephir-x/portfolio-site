@@ -9,29 +9,29 @@
     "downloadCv": "DOWNLOAD CV"
   },
   "hero": {
-    "badge": "Seeking Junior / Internship Roles",
-    "title": "Hello, I'm <span class=\"highlight\"><br>Kacper Gumulak</span>",
-    "subtitle": "A Computer Science student and <strong>Software Engineer</strong>. I bridge the gap between robust C#/.NET backends, dynamic React interfaces, and modern Cloud-Native architectures to build scalable, end-to-end applications.",
-    "btnProjects": "View My Projects <i class=\"fa-solid fa-arrow-right ml-8\"></i>",
-    "btnTalk": "Let's Talk"
+    "badge": "Open to Junior / Internship Roles",
+    "title": "Hi, I'm <span class=\"highlight\"><br>Kacper Gumulak</span>",
+    "subtitle": "Computer Science student and <strong>Junior Software & Cloud Engineer</strong>. I build web apps with C#/.NET and React, and I genuinely enjoy the second half of the job too - containerizing them, automating deployments, and keeping them alive on Linux and Azure.",
+    "btnProjects": "See My Projects <i class=\"fa-solid fa-arrow-right ml-8\"></i>",
+    "btnTalk": "Say Hi"
   },
   "about": {
     "badge": "My Story",
     "title": "Beyond the <span class=\"highlight\">Code.</span>",
-    "p1": "I am a Computer Science student at Cracow University of Technology with a highly pragmatic approach to problem-solving. I view software engineering not just as writing syntax, but as designing reliable systems that deliver tangible value. I take ownership of my work, thriving on the challenge of transforming complex business requirements into logical, well-structured architectures.",
-    "p2": "My professional journey didn't start in an IDE. Years of experience in customer service forged one of my strongest assets: communication. I learned how to listen actively, de-escalate stressful situations, and translate complex technical jargon into <span class=\"highlight\">clear, user-friendly language</span>. I build for people, not just for machines.",
-    "p3": "My drive to learn and optimize extends beyond traditional programming. I actively leverage AI tools and prompt engineering to streamline my daily workflows and accelerate development. When I step away from the keyboard to maintain a healthy balance, you'll find me out on running trails, hitting the gym, exploring new tech trends, or practicing my Spanish."
+    "p1": "I'm a Computer Science student at Cracow University of Technology, and my path into tech wasn't a straight line. I originally picked up C# because I wanted to make games. After a quick reality check on the junior job market, I switched to .NET backend, added React and TypeScript so I could ship full apps on my own, and somewhere along the way got completely hooked on Linux, Docker, and Azure.",
+    "p2": "Before writing code professionally, I worked in customer service and operations. When I got promoted to Shift Supervisor at ORLEN, I honestly wasn't sure if I'd handle running a whole shift - but day by day it clicked. Together with technical support at Polkomtel, it taught me how to stay calm when things break and explain tech stuff in <span class=\"highlight\">plain, human language</span> instead of sounding like a manual.",
+    "p3": "I like practical shortcuts that actually make sense, so I use AI tools every day to speed up debugging, scripting, and boring boilerplate (while making sure I understand every line I ship). Away from the terminal, I clear my head by running, hitting the gym, keeping up with new tech, and slowly developing my Spanish."
   },
   "skills": {
     "badge": "My Tech Stack",
-    "title": "Tools of the <span class=\"highlight\">Trade.</span>",
-    "p1": "From database design to automated cloud provisioning, I utilize a modern and versatile toolset. I focus on strict backend principles like <strong>Clean Architecture</strong> and <strong>MediatR</strong>, combined with Infrastructure as Code (Terraform) and serverless deployments (Azure) to ensure highly reliable, scalable performance.",
-    "p2": "On the frontend, I apply a detail-oriented engineering approach. Leveraging <strong>React and TypeScript</strong>, I build modular, performant interfaces rooted in the DRY principle. By eliminating redundant CSS, extracting complex logic into reusable components, and seamlessly integrating <strong>i18n localization</strong>.",
-    "p3": "Additionally, I actively bridge the engineering side with intelligent tools. By embracing advanced <strong>AI Workflows and Prompt Engineering</strong>, I accelerate my learning curves, optimize CI/CD pipelines, and streamline daily testing routines."
+    "title": "Tools I <span class=\"highlight\">Actually Use.</span>",
+    "p1": "Right now, my main focus is the infrastructure side of things. I spend a lot of time with <strong>Microsoft Azure, Terraform, Docker, and Linux</strong> - setting up private networks, Nginx proxies, automated GitHub Actions pipelines, and encrypted backups so my apps don't just work on localhost.",
+    "p2": "That's backed by a solid full-stack foundation. On the backend I stick to <strong>C# / .NET 11</strong>, Clean Architecture, and PostgreSQL, and on the frontend I build clean interfaces with <strong>React and TypeScript</strong> (or Vanilla JS when I want to keep things light, just like on this site).",
+    "p3": "I also enjoy mixing classic engineering with <strong>AI tools and Prompt Engineering</strong> - from speeding up my daily tests and troubleshooting to building small .NET agents that review pull requests or filter job offers for me."
   },
   "projects": {
     "badge": "Portfolio",
-    "title": "Featured <span class=\"highlight\">Projects.</span>",
+    "title": "Things I've <span class=\"highlight\">Built.</span>",
     "viewCode": "VIEW CODE <i class=\"fa-brands fa-github ml-8\"></i>"
   },
   "certs": {
@@ -40,16 +40,16 @@
     "verify": "Verify <i class=\"fa-solid fa-arrow-right ml-8\"></i>"
   },
   "contact": {
-    "badge": "Ready to start?",
-    "title": "Let's build something<br><span class=\"highlight\">exceptional</span> together.",
+    "badge": "Want to connect?",
+    "title": "Got a role or an idea?<br>Let's <span class=\"highlight\">talk.</span>",
     "call": "Call me",
-    "facebook": "Facebook page",
-    "linkedin": "LinkedIn profile",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
     "github": "Check my code",
     "email": "Email me"
   },
   "notFound": {
-    "message": "Oops! Looks like you got lost.<br>The page you're looking for doesn't exist.",
-    "button": "Return to Home"
+    "message": "Oops! Looks like this page took a wrong turn.<br>Even my Nginx reverse proxy couldn't find it.",
+    "button": "Back to Home"
   }
 }

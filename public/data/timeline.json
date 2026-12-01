@@ -1,74 +1,74 @@
 [
   {
     "id": 1,
-    "date": "2023 - Present",
+    "date": "2023 – 2024",
     "title": {
-      "en": "Engineering Foundations",
-      "pl": "Fundamenty Inżynierii"
+      "en": "Studies & First Real Responsibility",
+      "pl": "Studia i Pierwsza Prawdziwa Odpowiedzialność"
     },
     "description": {
-      "en": "Began Computer Science studies at Cracow University of Technology. Building strong foundations in OOP, algorithms, SQL databases, and working across Windows/Linux (WSL) environments.",
-      "pl": "Rozpoczęcie studiów informatycznych na Politechnice Krakowskiej. Budowanie silnych fundamentów z programowania obiektowego, algorytmów, baz danych SQL oraz pracy w środowiskach Windows/Linux (WSL)."
+      "en": "Started Computer Science at Cracow University of Technology and began working at ORLEN. Getting promoted to Shift Supervisor was a jump into deep water at first, but figuring it out day by day taught me how to lead a shift and stay calm under pressure.",
+      "pl": "Rozpoczęcie informatyki na Politechnice Krakowskiej i praca na ORLEN-ie. Awans na kierownika zmiany był na początku skokiem na głęboką wodę, ale z dnia na dzień łapałem rytm i nauczyłem się brać odpowiedzialność za ludzi oraz spokój pod presją."
     }
   },
   {
     "id": 2,
-    "date": "2024 - 2025",
+    "date": "2024 – 2025",
     "title": {
-      "en": "Backend & Architecture",
-      "pl": "Backend i Architektura"
+      "en": "Diving into .NET & Tech Support",
+      "pl": "Wejście w .NET i Wsparcie Klienta"
     },
     "description": {
-      "en": "Deep dive into the .NET ecosystem. Built desktop apps (WPF/MVVM) and developed ASP.NET Core REST APIs with Entity Framework Core, using Postman for endpoint testing.",
-      "pl": "Głębokie wejście w ekosystem .NET. Tworzenie aplikacji desktopowych (WPF/MVVM) oraz rozwój REST API w ASP.NET Core z użyciem Entity Framework Core i testowaniem endpointów w Postmanie."
+      "en": "Picked up C# with games in mind, then pragmatically pivoted to .NET backend, SQL, and REST APIs. Alongside studies, I worked as a Customer Advisor at Polkomtel, troubleshooting mobile devices and translating tech issues for everyday users.",
+      "pl": "Zacząłem od C# z myślą o grach, a pragmatycznie skręciłem w backend .NET, SQL i REST API. Równolegle pracowałem jako Doradca Klienta w Polkomtelu - diagnozowałem problemy z telefonami i usługami oraz tłumaczyłem technologię na ludzki język."
     }
   },
   {
     "id": 3,
-    "date": "Early 2026",
+    "date": "Q1–Q2 2026",
     "title": {
-      "en": "DevOps & JS Fundamentals",
-      "pl": "Podstawy DevOps i JS"
+      "en": "Docker, Git & Full-Stack Foundations",
+      "pl": "Docker, Git i Podstawy Full-Stacka"
     },
     "description": {
-      "en": "Expanded my knowledge toward web deployment and scripting. Certified in Docker containerization, Git version control, and built solid JavaScript foundations.",
-      "pl": "Rozszerzenie wiedzy w kierunku wdrażania aplikacji webowych i skryptowania. Certyfikacje z konteneryzacji Docker, systemu kontroli wersji Git oraz budowa solidnych fundamentów JavaScript."
+      "en": "Got tired of building backends that only lived in Swagger. Picked up Docker, Git workflows, JavaScript, and React so I could build complete web apps from scratch and actually ship them.",
+      "pl": "Znudziło mi się pisanie backendów widocznych wyłącznie w Swaggerze. Ogarnąłem Dockera, pracę z Gitem, JavaScript i Reacta, żeby budować pełne aplikacje webowe od zera i faktycznie puszczać je w świat."
     }
   },
   {
     "id": 4,
-    "date": "Mid 2026",
+    "date": "Q3 2026",
     "title": {
-      "en": "Commercial Web Development",
-      "pl": "Komercyjny Web Development"
+      "en": "First Commercial Experience",
+      "pl": "Pierwsze Komercyjne Doświadczenie"
     },
     "description": {
-      "en": "Started a Web Developer Internship at Allventures. Dove into TypeScript, React, and Vite to complete my Fullstack skill set while integrating AI tools to streamline daily coding routines.",
-      "pl": "Rozpoczęcie stażu jako Web Developer w Allventures. Praca z TypeScript, React i Vite w celu dopełnienia umiejętności Fullstack, przy jednoczesnej integracji narzędzi AI usprawniających codzienne kodowanie."
+      "en": "Completed a 3-month Web Developer internship at Allventures, working remotely via WireGuard VPN on the live Trawell e-commerce platform. Built cart and coupon logic, cleaned up React UI, and survived plenty of real code reviews.",
+      "pl": "Zakończyłem 3-miesięczne praktyki jako Web Developer w Allventures, pracując zdalnie przez WireGuard VPN nad żywą platformą e-commerce Trawell. Dowiozłem logikę koszyka i kuponów, posprzątałem UI w Reakcie i przeszedłem przez masę prawdziwych code review."
     }
   },
   {
     "id": 5,
-    "date": "Late 2026",
+    "date": "Q4 2026",
     "title": {
-      "en": "Enterprise & Cloud Pivot",
-      "pl": "Zwrot ku Enterprise i Cloud"
+      "en": "Cloud, Linux VPS & 2nd Place",
+      "pl": "Chmura, Własny VPS i 2. Miejsce"
     },
     "description": {
-      "en": "Transitioned towards the 'You build it, you run it' philosophy and complex enterprise systems. Mastered Terraform, SignalR, and strict Domain-Driven Design (DDD) to build real-time, scalable applications.",
-      "pl": "Przejście w stronę filozofii 'You build it, you run it' oraz złożonych systemów enterprise. Opanowanie Terraform, SignalR i ścisłego Domain-Driven Design (DDD) do budowy skalowalnych aplikacji czasu rzeczywistego."
+      "en": "Got hooked on infrastructure - automated Azure deployments with Terraform and squeezed 14 production containers onto a tiny Linux VPS with encrypted backups. On top of that, our Kraków360 app took 2nd place in Kraków's Open Data competition.",
+      "pl": "Wkręciłem się na dobre w infrastrukturę - zautomatyzowałem wdrożenia w Azure przez Terraforma i upchnąłem 14 produkcyjnych kontenerów na małym VPS-ie z szyfrowanymi backupami. Do tego nasza aplikacja Kraków360 zgarnęła 2. miejsce w konkursie Open Data Miasta Krakowa."
     }
   },
   {
     "id": 6,
-    "date": "Future",
+    "date": "2026+",
     "title": {
-      "en": "Ready to Build",
-      "pl": "Gotowy do Działania"
+      "en": "What's Next",
+      "pl": "Co Dalej"
     },
     "description": {
-      "en": "Seeking my first commercial role as a Junior Cloud/.NET Engineer to bring my dedication, robust infrastructure awareness, and skills to a real-world development team.",
-      "pl": "Poszukiwanie pierwszej komercyjnej roli jako Junior Cloud/.NET Engineer, aby wnieść zaangażowanie, świadomość solidnej infrastruktury i umiejętności do profesjonalnego zespołu programistów."
+      "en": "Wrapping up my Google Cloud Engineer Associate preparation and looking for a Junior Cloud, Cloud Support, or .NET Fullstack role where I can solve real problems and keep growing with an experienced team.",
+      "pl": "Kończę przygotowania w ramach kursu Google Cloud Engineer Associate i szukam roli Junior Cloud, Cloud Support albo .NET Fullstack, gdzie będę mógł rozwiązywać prawdziwe problemy i dalej rosnąć w ogarniętym zespole."
     }
   }
 ]
