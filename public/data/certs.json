@@ -1,6 +1,14 @@
 [
   {
     "id": 1,
+    "title": "Google Cloud: Associate Cloud Engineer Learning Path",
+    "issuer": "Google Cloud",
+    "date": { "en": "Issued: Dec 2026", "pl": "Wydano: Gru 2026" },
+    "icon": "fa-solid fa-cloud",
+    "verifyUrl": "https://www.skills.google/public_profiles/78fa9bf7-f1c3-426d-9d2b-1fa9d5033329"
+  },
+  {
+    "id": 2,
     "title": "Terraform 101: The Ultimate Hands-On Guide [Azure Edition]",
     "issuer": "Udemy",
     "date": { "en": "Issued: Aug 2026", "pl": "Wydano: Sie 2026" },
@@ -8,7 +16,7 @@
     "verifyUrl": "https://www.udemy.com/certificate/UC-648c31b3-ba97-46e9-948a-e909a9a83908/"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Microsoft Applied Skills: Get started with Azure management tasks",
     "issuer": "Microsoft",
     "date": { "en": "Issued: Jul 2026", "pl": "Wydano: Lip 2026" },
@@ -16,7 +24,7 @@
     "verifyUrl": "https://learn.microsoft.com/en-us/users/kacpergumulak-4947/credentials/f975113b70b379fd"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Intermediate React",
     "issuer": "Frontend Masters",
     "date": { "en": "Issued: Jun 2026", "pl": "Wydano: Cze 2026" },
@@ -24,7 +32,7 @@
     "verifyUrl": "https://static.frontendmasters.com/ud/c/3b223bdf3b/dVjsrZPBjd/intermediate-react-v6-frontendmasters.pdf"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Umiejętności Jutra AI 3.0",
     "issuer": "Google",
     "date": { "en": "Issued: Jun 2026", "pl": "Wydano: Cze 2026" },
@@ -32,7 +40,7 @@
     "verifyUrl": "https://cdn.umiejetnoscijutra.pl/certificates/6ff53eb4-1fc1-4adc-92fd-0a01df7c8590"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "TypeScript: From First Steps to Professional",
     "issuer": "Frontend Masters",
     "date": { "en": "Issued: Jun 2026", "pl": "Wydano: Cze 2026" },
@@ -40,7 +48,7 @@
     "verifyUrl": "https://static.frontendmasters.com/ud/c/3b223bdf3b/jfuxcgueUy/typescript-first-steps-frontendmasters.pdf"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "SQL Associate",
     "issuer": "DataCamp",
     "date": { "en": "Issued: Apr 2026 & Expires: Apr 2028", "pl": "Wydano: Kwi 2026 & Wygasa: Kwi 2028" },
@@ -48,7 +56,7 @@
     "verifyUrl": "https://www.datacamp.com/certificate/SQA0010192603264"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "Advanced JavaScript",
     "issuer": "Scrimba",
     "date": { "en": "Issued: Apr 2026", "pl": "Wydano: Kwi 2026" },
@@ -56,7 +64,7 @@
     "verifyUrl": "https://scrimba.com/@zephir-x:certs;cert2ffentAFNn4SRV7vFni6aT9hK3ipPVAEJ2d7kqQX4XuT3x"
   },
   {
-    "id": 8,
+    "id": 9,
     "title": "Responsive Web Design",
     "issuer": "freeCodeCamp",
     "date": { "en": "Issued: Mar 2026", "pl": "Wydano: Mar 2026" },
@@ -64,7 +72,7 @@
     "verifyUrl": "https://www.freecodecamp.org/certification/zephir/responsive-web-design-v9"
   },
   {
-    "id": 9,
+    "id": 10,
     "title": "Containerization and Virtualization with Docker & Kubernetes",
     "issuer": "DataCamp",
     "date": { "en": "Issued: Mar 2026", "pl": "Wydano: Mar 2026" },
@@ -72,20 +80,12 @@
     "verifyUrl": "https://www.datacamp.com/statement-of-accomplishment/track/e94095558cea0c8d5749b3f50c2bfc79164fce75?raw=1"
   },
   {
-    "id": 10,
+    "id": 11,
     "title": "Github Foundations",
     "issuer": "DataCamp",
     "date": { "en": "Issued: Mar 2026", "pl": "Wydano: Mar 2026" },
     "icon": "fa-brands fa-github",
     "verifyUrl": "https://www.datacamp.com/statement-of-accomplishment/track/b0f068be8a23f3839d1cd413494b5a4ed5c91dec?raw=1"
-  },
-  {
-    "id": 11,
-    "title": "Git Fundamentals",
-    "issuer": "DataCamp",
-    "date": { "en": "Issued: Mar 2026", "pl": "Wydano: Mar 2026" },
-    "icon": "fa-brands fa-git-alt",
-    "verifyUrl": "https://www.datacamp.com/statement-of-accomplishment/track/05b3363f073087f76806c4d37be17af79fa60812?raw=1#"
   },
   {
     "id": 12,
