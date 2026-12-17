@@ -1,6 +1,17 @@
 [
   {
     "id": 1,
+    "title": "Habla",
+    "description": {
+      "en": "I could read A1-A2 Spanish fine, but froze whenever I had to speak - so I built a voice-first trainer to fix it. Runs live at habla.com.pl on .NET 11, React 19, and SQLite, with ~1-2s voice turns via Gemini SSE + Azure TTS and an isolated public PL/EN demo.",
+      "pl": "Rozumiałem hiszpański z tekstu, ale zacinałem się przy mówieniu - więc zbudowałem głosowy trener, żeby to przełamać. Działa na żywo na habla.com.pl w .NET 11, React 19 i SQLite, z odpowiedziami głosowymi w ~1-2 s (Gemini SSE + Azure TTS) i izolowanym publicznym demo PL/EN."
+    },
+    "imageUrl": "/assets/images/habla.png",
+    "tags": [".NET 11", "React 19 & TS", "Google Gemini", "Azure Speech", "SQLite & EF Core", "Docker & CI/CD", "xUnit"],
+    "githubUrl": "https://github.com/zephir-x/habla"
+  },
+  {
+    "id": 2,
     "title": "Kraków360",
     "description": {
       "en": "Awarded 2nd place in Kraków's official Open Data competition. A Smart City app combining 52 municipal datasets across 18 districts - I built the .NET 9 backend, React 19 + Leaflet map UI, DeepSeek AI city assistant, and Docker/VPS deployment.",
@@ -11,18 +22,18 @@
     "githubUrl": "https://github.com/zephir-x/cracow360"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "VPS Edge Infra",
     "description": {
-      "en": "My self-hosted production Linux VPS running 14 Docker containers (4 web apps, 3 PostgreSQL databases, SQLite, a TCP game relay, and Watchtower) inside a tight 9.8 GB disk limit. Features Nginx behind Cloudflare IPv6, Pull CD, and daily encrypted backups to Cloudflare R2.",
-      "pl": "Mój własny produkcyjny serwer Linux VPS utrzymujący 14 kontenerów Dockera (4 aplikacje webowe, 3 bazy PostgreSQL, SQLite, serwer TCP do gry i Watchtower) w ciasnym limicie 9.8 GB dysku. Ma Nginx za Cloudflare IPv6, automatyczny Pull CD i codzienne szyfrowane backupy na Cloudflare R2."
+      "en": "My self-hosted production Linux VPS running 15+ Docker containers (web apps, PostgreSQL databases, SQLite, a TCP game relay, and Watchtower) inside a tight 9.8 GB disk limit. Features Nginx behind Cloudflare IPv6, Pull CD, and daily encrypted backups to Cloudflare R2.",
+      "pl": "Mój własny produkcyjny serwer Linux VPS utrzymujący 15+ kontenerów Dockera (aplikacje webowe, bazy PostgreSQL, SQLite, serwer TCP do gry i Watchtower) w ciasnym limicie 9.8 GB dysku. Ma Nginx za Cloudflare IPv6, automatyczny Pull CD i codzienne szyfrowane backupy na Cloudflare R2."
     },
     "imageUrl": "/assets/images/vps-infra.png",
     "tags": ["Linux & Bash", "Docker Compose", "Nginx", "Cloudflare DNS & R2", "Watchtower", "GitHub Actions", "UFW"],
     "githubUrl": "https://github.com/zephir-x/vps-edge-infrastructure"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "ProjectHub",
     "description": {
       "en": "A Jira-inspired team task manager with a live Kanban board powered by SignalR. Built with .NET 9, React 19, Clean Architecture, MediatR, role-based access control, and automated deployment straight to my Linux VPS.",
@@ -33,7 +44,7 @@
     "githubUrl": "https://github.com/zephir-x/pk-ztpai/tree/main/project"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "2D Billiards",
     "description": {
       "en": "A throwback to why I started learning C# in the first place - a 2D billiards physics engine written from scratch without Unity or Box2D. Includes 1v1 online multiplayer over my own Dockerized TCP relay server and 76 automated unit tests.",
@@ -44,7 +55,7 @@
     "githubUrl": "https://github.com/zephir-x/billards-game"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Code Reviewer",
     "description": {
       "en": "A small .NET 9 tool that runs inside GitHub Actions, reads pull request diffs via Octokit, and uses Google Gemini to drop inline comments when I accidentally sneak in bad architecture or security bugs.",
@@ -55,7 +66,7 @@
     "githubUrl": "https://github.com/zephir-x/code-reviewer"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "Job Matcher",
     "description": {
       "en": "Searching for a junior IT job gets repetitive fast, so I automated part of it. This scheduled .NET 9 worker scans job listings, scores them against my profile using Google Gemini, and pings the best matches straight to Discord.",
@@ -66,7 +77,7 @@
     "githubUrl": "https://github.com/zephir-x/job-matcher"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "Azure Infra Hub",
     "description": {
       "en": "Modular Terraform setup for deploying containerized .NET and PHP apps to Azure Container Apps (including an Nginx + PHP sidecar). Includes a private VNET, isolated PostgreSQL, Key Vault, Managed Identities, and self-hosted CI/CD runners behind Bastion.",
@@ -77,7 +88,7 @@
     "githubUrl": "https://github.com/zephir-x/azure-infrastructure-hub"
   },
   {
-    "id": 8,
+    "id": 9,
     "title": "GymCore",
     "description": {
       "en": "Full-stack booking and membership app for fitness clubs built with .NET 9, React, and PostgreSQL. Uses CQRS, EF Core optimistic concurrency to stop double bookings, and Stripe webhooks for subscriptions.",
@@ -86,17 +97,6 @@
     "imageUrl": "/assets/images/gymcore.jpg",
     "tags": [".NET 9", "React", "TypeScript", "CQRS", "PostgreSQL", "Docker", "Stripe API"],
     "githubUrl": "https://github.com/zephir-x/gymcore"
-  },
-  {
-    "id": 9,
-    "title": "Portfolio Site",
-    "description": {
-      "en": "The very website you're looking at right now - built with plain Vanilla JS, HTML, CSS, and JSON files instead of pulling in a 300 MB frontend framework. Comes with a custom PL/EN switcher, Docker setup, and Cloudflare Pages CI/CD.",
-      "pl": "Dokładnie ta strona, którą właśnie oglądasz - napisana w czystym Vanilla JS, HTML, CSS i JSON-ach zamiast stawiania 300 MB frameworka do prostej wizytówki. Ma własny przełącznik PL/EN, konfigurację w Dockerze i automatyczny deploy na Cloudflare Pages."
-    },
-    "imageUrl": "/assets/images/portfolio-site.png",
-    "tags": ["Vanilla JS", "HTML5", "CSS3", "JSON", "Docker", "Cloudflare Pages"],
-    "githubUrl": "https://github.com/zephir-x/portfolio-site"
   },
   {
     "id": 10,
